@@ -46,7 +46,7 @@ In summary, this command will start an interactive ScyllaDB session in a Docker 
 </details>
 
 
-## Run cassandra
+## Run Cassandra
 
 `docker run --rm -it -p 9042:9042 cassandra:4.1.1`
 
