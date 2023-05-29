@@ -1,6 +1,6 @@
 ## Motivation
 
-Develop scylla/cassandra drivers on Windows OS
+Develop scylla/cassandra drivers on Windows 11
 
 ## Install wsl
 
