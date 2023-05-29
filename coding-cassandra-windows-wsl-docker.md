@@ -54,7 +54,7 @@ In summary, this command will start an interactive ScyllaDB session in a Docker 
 
 go test -v -count=1 ./...
 
-##  Docker
+##  Docker commands
 
 Enter docker container:
 
