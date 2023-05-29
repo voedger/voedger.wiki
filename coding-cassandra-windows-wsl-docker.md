@@ -1,3 +1,7 @@
+## Motivation
+
+Develop scylla/cassandra drivers on Windows OS
+
 ## Install wsl
 
 - https://learn.microsoft.com/en-us/windows/wsl/install
