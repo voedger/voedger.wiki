@@ -1,4 +1,4 @@
-Scylla does NOT support JBOD, ref [FAQ](https://docs.scylladb.com/stable/glossary.html):
+Scylla does NOT support JBOD (Just a Bunch Of Disks), ref [FAQ](https://docs.scylladb.com/stable/glossary.html):
 
 ![image](https://github.com/voedger/voedger/assets/11589750/c83dc7dd-9517-4b70-b1ab-b12e19fdfa34)
 
