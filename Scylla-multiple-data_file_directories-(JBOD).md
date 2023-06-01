@@ -4,6 +4,7 @@ Scylla does NOT support JBOD (Just a Bunch Of Disks), ref [FAQ](https://docs.scy
 
 ![image](https://github.com/voedger/voedger/assets/11589750/c83dc7dd-9517-4b70-b1ab-b12e19fdfa34)
 
+Discussion (https://github.com/scylladb/scylladb/issues/830) about problem
 Use [RAID0 ](https://en.wikipedia.org/wiki/Standard_RAID_levels)instead:
 
 ![image](https://github.com/voedger/voedger/assets/11589750/c01795a0-d851-445a-8ffe-0340884e344f)
