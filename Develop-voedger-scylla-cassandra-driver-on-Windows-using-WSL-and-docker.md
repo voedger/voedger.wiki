@@ -22,6 +22,11 @@ https://docs.docker.com/engine/install/linux-postinstall/
 - sudo groupadd docker
 - sudo usermod -aG docker $USER
 
+## Install docker
+
+- sudo apt-get update
+- sudo apt install docker.io
+
 ## Run Scylla
 
 docker run --rm -it -p 9042:9042 scylladb/scylla:5.2 --smp 2
