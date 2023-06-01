@@ -1,0 +1,8 @@
+Scylla does NOT support JBOD, ref [FAQ](https://docs.scylladb.com/stable/glossary.html):
+
+![image](https://github.com/voedger/voedger/assets/11589750/c83dc7dd-9517-4b70-b1ab-b12e19fdfa34)
+
+Use [RAID0 ](https://en.wikipedia.org/wiki/Standard_RAID_levels)instead:
+
+![image](https://github.com/voedger/voedger/assets/11589750/2dacabd0-a8d4-42c5-ad7e-cb0c78e94a4c)
+
