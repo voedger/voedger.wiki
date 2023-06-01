@@ -15,6 +15,11 @@ Develop voedger scylla/cassandra drivers on Windows 11
 
 ![image](https://github.com/voedger/voedger/assets/11589750/b13c6242-5849-4343-bc2d-2c365ed95510)
 
+## Install docker
+
+- sudo apt-get update
+- sudo apt install docker.io
+
 ## Manage Docker as a non-root user
 
 https://docs.docker.com/engine/install/linux-postinstall/
@@ -22,10 +27,6 @@ https://docs.docker.com/engine/install/linux-postinstall/
 - sudo groupadd docker
 - sudo usermod -aG docker $USER
 
-## Install docker
-
-- sudo apt-get update
-- sudo apt install docker.io
 
 ## Run Scylla
 
