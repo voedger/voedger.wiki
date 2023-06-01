@@ -13,5 +13,5 @@ Use [RAID0 ](https://en.wikipedia.org/wiki/Standard_RAID_levels)instead:
 - Mount bigger storage
 - Stop node
 - Copy files from the existing storage to the new one
-- Change data_file_directories
+- Change data_file_directories parameter so that it points to the new storage
 - Start node
