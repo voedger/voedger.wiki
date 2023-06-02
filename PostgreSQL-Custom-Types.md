@@ -1,5 +1,3 @@
-## PosgreSQL
-
 https://www.postgresql.org/docs/current/sql-createtype.html
 
 ```sql
@@ -50,12 +48,8 @@ CREATE TYPE box (
 );
 ```
 
-### Compatibility
+## Compatibility
 
 The first form of the CREATE TYPE command, which creates a composite type, conforms to the SQL standard. The other forms are PostgreSQL extensions. The CREATE TYPE statement in the SQL standard also defines other forms that are not implemented in PostgreSQL.
 
 The ability to create a composite type with zero attributes is a PostgreSQL-specific deviation from the standard (analogous to the same case in CREATE TABLE).
-
-## Oracle
-
-[](
