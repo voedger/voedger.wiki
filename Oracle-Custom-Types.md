@@ -1,7 +1,7 @@
 https://docs.oracle.com/en/database/oracle/oracle-database/12.2/lnpls/CREATE-TYPE-statement.html
 
 ```sql
-CREATE TYPE customer_typ_demo AS OBJECT
+CREATE TYPE customer_typ AS OBJECT
     ( customer_id        NUMBER(6)
     , cust_first_name    VARCHAR2(20)
     , cust_last_name     VARCHAR2(20)
@@ -13,6 +13,13 @@ CREATE TYPE customer_typ_demo AS OBJECT
     , cust_email         VARCHAR2(30)
     , cust_orders        ORDER_LIST_TYP
     ) ;
+
+-- Subtype (inheritance)
+
+CREATE TYPE corporate_customer_typ_demo UNDER customer_typ
+    ( account_mgr_id     NUMBER(6)
+    );
+
 ```
 
 In this example, the data_typ1 ADT is created with one member function prod, which is implemented in the CREATE TYPE BODY statement:
