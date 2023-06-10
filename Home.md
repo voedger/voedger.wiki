@@ -1,14 +1,14 @@
 - [Manage requirements](https://github.com/voedger/voedger/wiki/Manage-requirements)
 
-https://en.wikipedia.org/wiki/DevOps
+## DevOps
 
-DevOps is a set of practices that combines software development (Dev) and IT operations (Ops).
-- Coding – code development and review, source code management tools, code merging.
-- Building – continuous integration tools, build status.
-- Testing – continuous testing tools that provide quick and timely feedback on business risks.
-- Packaging – artifact repository, application pre-deployment staging.
-- Releasing – change management, release approvals, release automation.
-- Configuring – infrastructure configuration and management, infrastructure as code tools.
-- Monitoring – applications performance monitoring, end-user experience.
-
-
+> DevOps is a set of practices that combines software development (Dev) and IT operations (Ops).
+> - Coding – code development and review, source code management tools, code merging.
+> - Building – continuous integration tools, build status.
+> - Testing – continuous testing tools that provide quick and timely feedback on business risks.
+> - Packaging – artifact repository, application pre-deployment staging.
+> - Releasing – change management, release approvals, release automation.
+> - Configuring – infrastructure configuration and management, infrastructure as code tools.
+> - Monitoring – applications performance monitoring, end-user experience.
+> 
+> https://en.wikipedia.org/wiki/DevOps
