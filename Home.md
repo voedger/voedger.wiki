@@ -1,3 +1,13 @@
+## TODO
+
+wiki
+- Easy to create
+- Automatic TOC
+
+issues
+- Easy to find
+- Easy to link
+
 ## Links
 
 - [Business backlog](https://github.com/voedger/voedger/issues?q=is%3Aopen+is%3Aissue+label%3Abusiness+label%3Abacklog)
