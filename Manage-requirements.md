@@ -4,4 +4,4 @@
 
 - Business requirements are those that come from the Project Owner
 - Business requirements are grouped into epics
-- Epic is represented by an issue with the `epic` label [example](#47)
+- Epic is represented by an issue with the `epic` label. Example: [Air as a Voedger application ](https://github.com/voedger/voedger/issues/47)
