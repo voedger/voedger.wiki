@@ -12,7 +12,7 @@
 
 - backlog contains top-level issues
 - backlog issue is labeled with `backlog`
-- [business backlog](https://github.com/voedger/voedger/issues?q=is%3Aopen+is%3Aissue+label%3Abusiness+label%3Abacklog) issues have both `backlog` and `business` labels
+- [business backlog](https://github.com/orgs/voedger/projects/9/views/6) issues have both `backlog` and `business` labels
 
 ## Epic Issue
 
