@@ -2,6 +2,6 @@
 > 
 > https://www.ibm.com/topics/what-is-requirements-management
 
-- Business requirements are ones created by Project Owner
+- Business requirements are those that come from the Project Owner
 - Business requirements are grouped into epics
 - Epic is represented by an issue with `epic` label
