@@ -9,4 +9,4 @@
 ## Epic issue
 - Example: [Air as a Voedger application ](https://github.com/voedger/voedger/issues/47)
 - Every business requirement is represented as a tasklist
-- Special tasklist "Misc" keeps non-business requirements
+- Special tasklist "Misc" keeps non-business requirements/issues
