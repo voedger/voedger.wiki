@@ -3,6 +3,7 @@
 wiki
 - Easy to create
 - Automatic TOC
+- Easy to export
 
 issues
 - Easy to find
