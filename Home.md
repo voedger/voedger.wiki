@@ -1,3 +1,5 @@
+- https://github.com/voedger/voedger/wiki/Manage-requirements
+
 https://en.wikipedia.org/wiki/DevOps
 
 DevOps is a set of practices that combines software development (Dev) and IT operations (Ops).
@@ -8,3 +10,5 @@ DevOps is a set of practices that combines software development (Dev) and IT ope
 - Releasing – change management, release approvals, release automation.
 - Configuring – infrastructure configuration and management, infrastructure as code tools.
 - Monitoring – applications performance monitoring, end-user experience.
+
+
