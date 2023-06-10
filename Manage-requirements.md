@@ -6,8 +6,7 @@
 
 - Business requirements are those that come from the Project Owner
 - Business requirement is labeled with `business` label
-- Business requirements can be grouped into epics
-- Epic is represented by an issue with the `epic` label 
+- Business requirements can be grouped into epics (issues with `epic` label)
 
 ## backlog
 
@@ -17,6 +16,7 @@
 
 ## Epic Issue
 
+- Epic is represented by an issue with the `epic` label 
 - Example: [Air as a Voedger application ](https://github.com/voedger/voedger/issues/47)
 - Tasklist "Business" keeps business requirements/issues
 - Special tasklist "Misc" keeps non-business requirements/issues
