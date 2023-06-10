@@ -4,4 +4,4 @@
 
 - Business requirements are those that come from the Project Owner
 - Business requirements are grouped into epics
-- Epic is represented by an issue with `epic` label
+- Epic is represented by an issue with the `epic` label [example](#47)
