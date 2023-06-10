@@ -1,0 +1,7 @@
+> The purpose of requirements management is to ensure product development goals are successfully met. It is a set of techniques for documenting, analyzing, prioritizing, and agreeing on requirements so that engineering teams always have current and approved requirements. 
+> 
+> https://www.ibm.com/topics/what-is-requirements-management
+
+- Business requirements are ones created by Project Owner
+- Business requirements are grouped into epics
+- Epic is represented by an issue with `epic` label
