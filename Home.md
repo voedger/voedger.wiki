@@ -1,4 +1,4 @@
-- https://github.com/voedger/voedger/wiki/Manage-requirements
+- [Manage requirements](https://github.com/voedger/voedger/wiki/Manage-requirements)
 
 https://en.wikipedia.org/wiki/DevOps
 
