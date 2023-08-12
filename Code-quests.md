@@ -1,1 +1,0 @@
-- [example](https://github.com/voedger/voedger/blob/4286d5646acb088999040696b0de94f04d3a1a6a/pkg/ihttpimpl/impl_test.go#LL60-L61)
