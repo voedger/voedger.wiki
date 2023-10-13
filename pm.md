@@ -11,7 +11,7 @@
 |  | Demo application | [VQL (DDL + DML) for TableStatus and SalesMetric](https://github.com/voedger/voedger/issues/633) | Maksim |  |
 |  |  | [TableStatus view maintenance](https://github.com/voedger/voedger/issues/526) | Victor |  |
 | [ctool](https://github.com/voedger/voedger/issues/31) | [ctool](https://github.com/voedger/voedger/issues/31) | [ctool: replace AppNode: integration test](https://github.com/voedger/voedger/issues/206) | Alexey@sigma |  |
-|  | [https://github.com voedger voedger issues 727](https://github.com/voedger/voedger/issues/31) | --- | Alexey@sigma |  |
+|  | [voedger voedger issues 727](https://github.com/voedger/voedger/issues/31) | --- | Alexey@sigma |  |
 |  | [ctool: Testing #551](https://github.com/voedger/voedger/issues/551) | [Design](https://github.com/voedger/voedger/issues/551) | Maksim |  |
 | [Air => Voedger](https://github.com/voedger/voedger/issues/47) | [Describe Air command/queries using Voedger SQL](https://github.com/voedger/voedger/issues/275) | [describe system commands and queries in sys package #672](https://github.com/voedger/voedger/issues/672) | Denis |  |
 |  |  | [ALTER WORKSPACE is always possible in the workspace package](https://github.com/voedger/voedger/issues/703) | Michael |  |
