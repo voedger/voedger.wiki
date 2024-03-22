@@ -16,5 +16,5 @@
 
 ## See also
 
-- [Overview 0.1](#461)
-- [Overview 0.2](#877)
+- [Overview 0.1](https://github.com/voedger/voedger/issues/461)
+- [Overview 0.2](https://github.com/voedger/voedger/issues/877)
