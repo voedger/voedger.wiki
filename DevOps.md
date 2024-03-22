@@ -3,8 +3,8 @@
 - [Go Vulnerability Management](https://github.com/voedger/voedger/issues/652)
 - [ctool: integration tests suite](https://github.com/voedger/voedger/issues/39)
 
-## DevOps
 
+**DevOps**:
 > DevOps is a set of practices that combines software development (Dev) and IT operations (Ops).
 > - Coding – code development and review, source code management tools, code merging.
 > - Building – continuous integration tools, build status.
