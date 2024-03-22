@@ -1,1 +1,3 @@
 - [Daily Test Suite](https://github.com/voedger/voedger/issues/669)
+- [Go Vulnerability Management](https://github.com/voedger/voedger/issues/652)
+- [ctool: integration tests suite](https://github.com/voedger/voedger/issues/39)
