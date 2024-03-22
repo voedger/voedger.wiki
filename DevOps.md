@@ -1,0 +1,1 @@
+- [Daily Test Suite](https://github.com/voedger/voedger/issues/669)
