@@ -1,4 +1,4 @@
-## Epics and Tasks
+## Epics and tasks, per person
 
 - Epics: [issues that belong to voedger-pm project](https://github.com/voedger/voedger/issues?q=is%3Aopen+is%3Aissue+project%3Avoedger%2F11)
 - Tasks: assigned [issues without project](https://github.com/voedger/voedger/issues?q=is%3Aissue+is%3Aopen+no%3Aproject)
