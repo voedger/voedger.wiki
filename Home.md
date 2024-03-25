@@ -16,7 +16,6 @@
 
 ## Notable epics
 
-- [Documentation](https://github.com/voedger/voedger/issues/1768)
 - [DevOps](DevOps)
 
 ## See also
