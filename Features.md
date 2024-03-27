@@ -14,4 +14,4 @@
 
 ## Development
 
-- [Generate ORM](https://github.com/voedger/voedger/issues/1490)
+- [ORM](https://github.com/voedger/voedger/issues/1490)
