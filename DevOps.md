@@ -3,6 +3,7 @@
 - [Go Vulnerability Management](https://github.com/voedger/voedger/issues/652)
 - [Verification Email L10n (localization)](https://github.com/voedger/voedger/issues/203)
 - [ctool: integration tests suite](https://github.com/voedger/voedger/issues/39)
+- [PR auto-merge](https://github.com/voedger/voedger/issues/97)
 
 
 **DevOps**:
