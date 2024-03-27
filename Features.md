@@ -6,7 +6,7 @@
 ## Cluster Management
 
 - [Upgrade](https://github.com/voedger/voedger/issues/1028)
-- [https](https://github.com/voedger/voedger/issues/1164)
+- [Https](https://github.com/voedger/voedger/issues/1164)
 - [Backup/Restore](https://github.com/voedger/voedger/issues/765)
 - [Alerts](https://github.com/voedger/voedger/issues/1557)
 - [Security: grafana, prometheus](https://github.com/voedger/voedger/issues/1554)
