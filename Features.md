@@ -1,5 +1,6 @@
 - [Scheduled Projectors](https://github.com/voedger/voedger/issues/1777)
 - [Handle Application Requests](https://github.com/voedger/voedger/issues/1254)
+- [Uniques with multiple fields](https://github.com/voedger/voedger/issues/1028)
 
 ## Cluster Management
 
