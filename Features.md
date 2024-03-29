@@ -14,4 +14,5 @@
 
 ## Development
 
-- [ORM](https://github.com/voedger/voedger/issues/1490)
+- [vpm orm](https://github.com/voedger/voedger/issues/1490)
+- [vpm init, tidy](https://github.com/voedger/voedger/issues/1791)
