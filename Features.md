@@ -14,6 +14,10 @@
 
 ## Development
 
+Configuration
 - [vpm baseline](https://github.com/voedger/voedger/issues/1057)
 - [vpm orm](https://github.com/voedger/voedger/issues/1490)
 - [vpm init, tidy](https://github.com/voedger/voedger/issues/1791)
+
+Coding
+- [state: low-level API for testing]https://github.com/voedger/voedger/issues/1647
