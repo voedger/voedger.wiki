@@ -20,4 +20,4 @@ Configuration
 - [vpm init, tidy](https://github.com/voedger/voedger/issues/1791)
 
 Coding
-- [state: low-level API for testing]https://github.com/voedger/voedger/issues/1647
+- [state: low-level API for testing](https://github.com/voedger/voedger/issues/1647)
