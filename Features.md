@@ -21,3 +21,8 @@ Configuration
 
 Coding
 - [state: low-level API for testing](https://github.com/voedger/voedger/issues/1647)
+
+
+## Standarts, protocols
+
+- [VSQL Types](https://github.com/voedger/voedger/issues/1829)
