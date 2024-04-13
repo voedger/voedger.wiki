@@ -1,6 +1,6 @@
 - [Scheduled Projectors](https://github.com/voedger/voedger/issues/1777)
 - [API Gateway](https://github.com/voedger/voedger/issues/1254)
-- [Uniques with multiple fields](https://github.com/voedger/voedger/issues/1028)
+- [Uniques with multiple fields](https://github.com/voedger/voedger/issues/867)
 - [Verification Email L10n (localization)](https://github.com/voedger/voedger/issues/203)
 
 ## Cluster Management
