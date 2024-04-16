@@ -19,8 +19,3 @@
 | mail2nnv| [Epics](https://github.com/voedger/voedger/issues?q=is%3Aopen+is%3Aissue+project%3Avoedger%2F11+assignee%3Amail2nnv)| [Tasks](https://github.com/voedger/voedger/issues?q=is%3Aissue+is%3Aopen+no%3Aproject+assignee%3Amail2nnv) |
 | maxim-ge| [Epics](https://github.com/voedger/voedger/issues?q=is%3Aopen+is%3Aissue+project%3Avoedger%2F11+assignee%3Amaxim-ge)| [Tasks](https://github.com/voedger/voedger/issues?q=is%3Aissue+is%3Aopen+no%3Aproject+assignee%3Amaxim-ge) |
 | michael-say| [Epics](https://github.com/voedger/voedger/issues?q=is%3Aopen+is%3Aissue+project%3Avoedger%2F11+assignee%3Amichael-say)| [Tasks](https://github.com/voedger/voedger/issues?q=is%3Aissue+is%3Aopen+no%3Aproject+assignee%3Amichael-say) |
-
-## See also
-
-- [Overview 0.1](https://github.com/voedger/voedger/issues/461)
-- [Overview 0.2](https://github.com/voedger/voedger/issues/877)
