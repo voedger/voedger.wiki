@@ -1,9 +1,8 @@
 ## Resources
 
 - [Knowledge base](https://github.com/voedger/kb/issues)
-- Documentation: [Sources](https://github.com/voedger/voedger-docs), [Site](https://docs.voedger.io)
-- Internals: [Sources](https://github.com/voedger/voedger-internals), [Site](https://internals.voedger.io)
-
+- Documentation: [Site](https://docs.voedger.io), [Sources](https://github.com/voedger/voedger-docs) 
+- Internals: [Site](https://internals.voedger.io), [Sources](https://github.com/voedger/voedger-internals)
 
 ## Epics and tasks, per person
 
