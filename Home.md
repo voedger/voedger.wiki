@@ -1,3 +1,10 @@
+## Resources
+
+- [Knowledge base](https://github.com/voedger/kb/issues)
+- [Internals: github](https://github.com/voedger/voedger-internals)
+- [internals.voedger.io](https://internals.voedger.io)
+
+
 ## Epics and tasks, per person
 
 - Epics: [issues that belong to voedger-pm project](https://github.com/voedger/voedger/issues?q=is%3Aopen+is%3Aissue+project%3Avoedger%2F11)
