@@ -4,12 +4,12 @@
 - [Internals](https://internals.voedger.io), (internals' [sources](https://github.com/voedger/voedger-internals))
 - [Knowledge base](https://github.com/voedger/kb/issues)
 
-## Workflow Guidelines
+## Workflow guidelines
 
 - [Goals, Epics, Tasks](https://github.com/voedger/kb/issues/42)
 - [Workflow design](https://github.com/voedger/voedger/issues/1928)
 
-## Development
+## Development guidelines
 
 - [golang](https://github.com/voedger/kb/issues/11)
 - [go package structure](https://github.com/voedger/kb/issues/45)
