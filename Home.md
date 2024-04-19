@@ -1,7 +1,7 @@
 ## Resources
 
-- [Documentation](https://docs.voedger.io) ([sources](https://github.com/voedger/voedger-docs))
-- [Internals](https://internals.voedger.io), ([sources](https://github.com/voedger/voedger-internals))
+- [Documentation](https://docs.voedger.io) (documentation [sources](https://github.com/voedger/voedger-docs))
+- [Internals](https://internals.voedger.io), (internals' [sources](https://github.com/voedger/voedger-internals))
 - [Knowledge base](https://github.com/voedger/kb/issues)
 
 ## Workflow Guidelines
