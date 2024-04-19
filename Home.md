@@ -4,9 +4,12 @@
 - Internals: [Site](https://internals.voedger.io), [Sources](https://github.com/voedger/voedger-internals)
 - [Knowledge base](https://github.com/voedger/kb/issues)
 
-## Guides
+## Workflow Guidelines
 
 - [Goals, Epics, Tasks](https://github.com/voedger/kb/issues/42)
+
+## Development
+
 - [golang](https://github.com/voedger/kb/issues/11)
 - [go package structure](https://github.com/voedger/kb/issues/45)
 - [Voedger MIT license boilerplate](https://github.com/voedger/kb/issues/44)
