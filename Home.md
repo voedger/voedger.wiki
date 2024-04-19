@@ -13,7 +13,7 @@
 
 - [golang](https://github.com/voedger/kb/issues/11)
 - [go package structure](https://github.com/voedger/kb/issues/45)
-- [Voedger license boilerplates](https://github.com/voedger/kb/issues/44)
+- [Voedger licenses boilerplates](https://github.com/voedger/kb/issues/44)
 - [Path Structure](https://github.com/voedger/kb/issues/41)
 - [URL Structure](https://github.com/voedger/kb/issues/35)
 
