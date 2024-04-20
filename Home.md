@@ -19,7 +19,7 @@
 - [Path Structure](https://github.com/voedger/kb/issues/41)
 - [URL Structure](https://github.com/voedger/kb/issues/35)
 
-## Epics and tasks, per person
+## Who is working on what
 
 - Epics: [issues that belong to voedger-pm project](https://github.com/voedger/voedger/issues?q=is%3Aopen+is%3Aissue+project%3Avoedger%2F11)
 - Tasks: assigned [issues without project](https://github.com/voedger/voedger/issues?q=is%3Aissue+is%3Aopen+no%3Aproject)
