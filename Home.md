@@ -8,7 +8,7 @@
 
 ## Workflow guidelines
 
-- [Goals, Epics, Tasks](https://github.com/voedger/kb/issues/42)
+- Concepts: [Goals, Epics, Tasks](https://github.com/voedger/kb/issues/42)
 - [Workflow design](https://github.com/voedger/voedger/issues/1928)
 
 ## Development guidelines
