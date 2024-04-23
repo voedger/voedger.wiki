@@ -1,5 +1,6 @@
 - [Update voedger dependency](https://github.com/voedger/voedger/issues/1546)
 - [Daily Test Suite](https://github.com/voedger/voedger/issues/669)
+  - [Send an alert when the Daily Test fails](https://github.com/voedger/voedger/issues/1951)
 - [Go Vulnerability Management](https://github.com/voedger/voedger/issues/652)
 - [Verification Email L10n (localization)](https://github.com/voedger/voedger/issues/203)
 - [ctool: integration tests suite](https://github.com/voedger/voedger/issues/39)
