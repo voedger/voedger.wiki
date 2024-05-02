@@ -12,7 +12,7 @@ Project management
 ## Workflow guidelines
 
 - Concepts: [Goals, Epics, Tasks](https://github.com/voedger/kb/issues/42)
-- [Use Cases](https://github.com/voedger/voedger/issues/1928)
+- [Workflow Stories](https://github.com/voedger/voedger/issues/1928)
 
 ## Development guidelines
 
