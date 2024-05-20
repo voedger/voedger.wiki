@@ -1,4 +1,4 @@
-- [Deliver, Deploy, Release](https://github.com/voedger/voedger/issues/1813)
+- [Cherry picking, Delivery, Deployment](https://github.com/voedger/voedger/issues/1813)
 - [Update voedger dependency](https://github.com/voedger/voedger/issues/1546)
 - [Daily Test Suite](https://github.com/voedger/voedger/issues/669)
   - [Send an alert when the Daily Test fails](https://github.com/voedger/voedger/issues/1951)
