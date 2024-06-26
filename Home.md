@@ -16,7 +16,7 @@ Project management
 
 ## Development guidelines
 
-- [Cheat sheet](https://github.com/voedger/voedger/wiki/Cheat-sheet)
+- [GitHub cheat sheet](https://github.com/voedger/kb/issues/50)
 - [golang](https://github.com/voedger/kb/issues/11)
 - [go package structure](https://github.com/voedger/kb/issues/45)
 - [Voedger licenses boilerplates](https://github.com/voedger/kb/issues/44)
