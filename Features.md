@@ -1,1 +1,0 @@
-Migrated to https://internals.voedger.io
