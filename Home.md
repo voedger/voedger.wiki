@@ -15,11 +15,11 @@ Project management
 
 ## Development guidelines
 
-- [GitHub cheat sheet](https://github.com/voedger/kb/issues/50)
 - [golang](https://github.com/voedger/kb/issues/11)
 - [Voedger licenses boilerplates](https://github.com/voedger/kb/issues/44)
 - [Path Structure](https://github.com/voedger/kb/issues/41)
 - [URL Structure](https://github.com/voedger/kb/issues/35)
+- [GitHub cheat sheet](https://github.com/voedger/kb/issues/50)
 
 ## Who is working on what
 
