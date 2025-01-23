@@ -1,4 +1,5 @@
 - [Cherry picking, Delivery, Deployment](https://github.com/untillpro/air-devops/blob/main/howto/cherry-picking.md)
+- [devops: cas, amazondb](https://github.com/voedger/voedger/issues/3176)
 - [Update voedger dependency](https://github.com/voedger/voedger/issues/1546)
 - [Daily Test Suite](https://github.com/voedger/voedger/issues/669)
   - [Send an alert when the Daily Test fails](https://github.com/voedger/voedger/issues/1951)
