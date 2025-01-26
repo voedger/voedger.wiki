@@ -15,7 +15,7 @@ Project management
 
 ## Development guidelines
 
-- [golang](https://github.com/voedger/kb/issues/11)
+- [golang](https://github.com/voedger/voedger-kb/blob/main/go-guidelines.md)
 - [Voedger licenses boilerplates](https://github.com/voedger/kb/issues/44)
 - [Path Structure](https://github.com/voedger/kb/issues/41)
 - [URL Structure](https://github.com/voedger/kb/issues/35)
