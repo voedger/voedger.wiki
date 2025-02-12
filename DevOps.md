@@ -1,3 +1,4 @@
+- [Request pull request review from Copilot](https://github.com/voedger/voedger/settings/rules)
 - [Cherry picking, Delivery, Deployment](https://github.com/untillpro/air-devops/blob/main/howto/cherry-picking.md)
 - [devops: cas, amazondb](https://github.com/voedger/voedger/issues/3176)
 - [Update voedger dependency](https://github.com/voedger/voedger/issues/1546)
