@@ -9,7 +9,7 @@
 - [ctool: integration tests suite](https://github.com/voedger/voedger/issues/39)
 - [Automatic AI review](https://github.com/voedger/voedger/issues/3519)
 
-Deprecated:
+Obsoleted:
 - [PR auto-merge](https://github.com/voedger/voedger/issues/97)
 
 
