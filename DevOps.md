@@ -1,4 +1,5 @@
 - [Request pull request review from Copilot](https://github.com/voedger/voedger/settings/rules)
+- [Auto-merge for small PRs](https://github.com/voedger/voedger/issues/3767)
 - [Cherry picking, Delivery, Deployment](https://github.com/untillpro/air-devops/blob/main/howto/cherry-picking.md)
 - [devops: cas, amazondb](https://github.com/voedger/voedger/issues/3176)
 - [Update voedger dependency](https://github.com/voedger/voedger/issues/1546)
